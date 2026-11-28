@@ -112,6 +112,16 @@
  "12": {
   "gw": 12,
   "predicted": 50.9,
+  "actual": 2,
+  "rank": 2290541,
+  "captain": "Haaland",
+  "chip": null,
+  "model": "fplm",
+  "note": ""
+ },
+ "13": {
+  "gw": 13,
+  "predicted": 53.1,
   "actual": null,
   "rank": null,
   "captain": "Haaland",
