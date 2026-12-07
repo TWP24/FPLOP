@@ -132,8 +132,8 @@
  "14": {
   "gw": 14,
   "predicted": 54.3,
-  "actual": 25,
-  "rank": 2367000,
+  "actual": 48,
+  "rank": 1863364,
   "captain": "Haaland",
   "chip": null,
   "model": "fplm",
