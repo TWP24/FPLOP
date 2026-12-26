@@ -162,9 +162,19 @@
  "17": {
   "gw": 17,
   "predicted": 55.1,
+  "actual": 0,
+  "rank": 2422750,
+  "captain": "Gro\u00df",
+  "chip": null,
+  "model": "fplm",
+  "note": ""
+ },
+ "18": {
+  "gw": 18,
+  "predicted": 56.7,
   "actual": null,
   "rank": null,
-  "captain": "Gro\u00df",
+  "captain": "Haaland",
   "chip": null,
   "model": "fplm",
   "note": ""
