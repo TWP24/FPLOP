@@ -162,8 +162,8 @@
  "17": {
   "gw": 17,
   "predicted": 55.1,
-  "actual": 0,
-  "rank": 2422750,
+  "actual": 37,
+  "rank": 2892810,
   "captain": "Gro\u00df",
   "chip": null,
   "model": "fplm",
